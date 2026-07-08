@@ -1,0 +1,56 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+  canonicalUrl?: string;
+}
+
+const {
+  title = "Visual MCP Workspace - Model Context Protocol Server Builder & FastMCP Boilerplate Generator",
+  description = "Visually build Model Context Protocol (MCP) servers. Generate production-ready Python FastMCP and TypeScript boilerplate code, Claude Desktop configs, and Cursor tool setups instantly in the browser.",
+  canonicalUrl = "https://mcp-server-builder.prophecccy.xyz"
+} = Astro.props;
+
+// SoftwareApplication structured data schema
+const schemaJson = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Visual MCP Workspace",
+  "headline": "Model Context Protocol Server Builder",
+  "description": description,
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "browserRequirements": "Requires HTML5",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD"
+  }
+});
+---
+
+<!-- Canonical URL -->
+<link rel="canonical" href={canonicalUrl} />
+
+<!-- Primary Meta Tags -->
+<title>{title}</title>
+<meta name="title" content={title} />
+<meta name="description" content={description} />
+<meta name="keywords" content="Model Context Protocol, MCP, FastMCP, MCP Server Builder, Claude Desktop Config Maker, Cursor MCP Tool Creator, MCP Boilerplate Generator, LLM tools, developer dashboard" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content="https://mcp-server-builder.prophecccy.xyz/og-image.png" />
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content={canonicalUrl} />
+<meta property="twitter:title" content={title} />
+<meta property="twitter:description" content={description} />
+<meta property="twitter:image" content="https://mcp-server-builder.prophecccy.xyz/og-image.png" />
+
+<!-- Structured Data -->
+<script type="application/ld+json" set:html={schemaJson} />

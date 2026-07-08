@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Workspace } from '../components/Workspace';
+---
+
+<Layout>
+  <main class="h-screen w-full flex flex-col overflow-hidden">
+    <!-- Header -->
+    <header class="h-14 border-b border-slate-900 bg-slate-950/60 backdrop-blur-md px-6 flex items-center justify-between shrink-0">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-sky-400 to-indigo-500 p-[1.5px]">
+          <div class="w-full h-full rounded-[7px] bg-slate-950 flex items-center justify-center font-bold text-xs text-sky-400">
+            V
+          </div>
+        </div>
+        <div>
+          <h1 class="text-sm font-bold tracking-tight text-white">Visual MCP Workspace</h1>
+          <p class="text-[10px] text-slate-400 font-medium">Model Context Protocol Developer Suite</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="text-[10px] px-2.5 py-0.5 rounded-full border border-sky-500/20 bg-sky-500/5 text-sky-400 font-bold uppercase tracking-wider">v1.0.0</span>
+      </div>
+    </header>
+
+    <!-- Workspace React Island -->
+    <Workspace client:load />
+  </main>
+</Layout>

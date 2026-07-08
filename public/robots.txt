@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mcp-server-builder.prophecccy.xyz/sitemap-index.xml

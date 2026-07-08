@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+    
+    <!-- Hexagon Border Gradient -->
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <!-- Node Glow Gradient -->
+    <linearGradient id="nodeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#3b82f6" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Base 1:1 Background -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+
+  <g filter="url(#shadow)">
+    <!-- Outer Hexagon -->
+    <polygon points="256,70 417,163 417,349 256,442 95,349 95,163" 
+             fill="none" 
+             stroke="url(#glowGrad)" 
+             stroke-width="12" 
+             stroke-linejoin="round" />
+
+    <!-- Inner Central Core -->
+    <circle cx="256" cy="256" r="48" fill="url(#nodeGrad)" />
+
+    <!-- Server Connections (MCP Concept) -->
+    <!-- Top Node -->
+    <circle cx="256" cy="120" r="20" fill="#38bdf8" />
+    <line x1="256" y1="140" x2="256" y2="208" stroke="#38bdf8" stroke-width="6" />
+
+    <!-- Bottom Left Node -->
+    <circle cx="138" cy="324" r="20" fill="#6366f1" />
+    <line x1="152" y1="314" x2="214" y2="278" stroke="#6366f1" stroke-width="6" />
+
+    <!-- Bottom Right Node -->
+    <circle cx="374" cy="324" r="20" fill="#10b981" />
+    <line x1="360" y1="314" x2="298" y2="278" stroke="#10b981" stroke-width="6" />
+    
+    <!-- Subtle Inner Data Ring -->
+    <circle cx="256" cy="256" r="100" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="8 8" opacity="0.3" />
+  </g>
+</svg>
