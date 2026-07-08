@@ -10,7 +10,7 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => page === 'https://mcp-server-builder.prophecccy.xyz/'
+      filter: (page) => page === 'https://mcp-server-builder.prophecccy.xyz/' || page === 'https://mcp-server-builder.prophecccy.xyz/docs/'
     })
   ],
   vite: {
