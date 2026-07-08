@@ -7,7 +7,12 @@ import tailwindcss from '@tailwindcss/vite';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://mcp-server-builder.prophecccy.xyz/',
-  integrations: [react(), sitemap()],
+  integrations: [
+    react(),
+    sitemap({
+      filter: (page) => page === 'https://mcp-server-builder.prophecccy.xyz/'
+    })
+  ],
   vite: {
     plugins: [tailwindcss()],
   },
